@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DientesLimpios.Core.Dominio\DientesLimpios.Core.Dominio.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="CasosDeUso\Cita\Comandos\" />
+    <Folder Include="CasosDeUso\Cita\Consultas\" />
+    <Folder Include="CasosDeUso\Dentista\Comandos\" />
+    <Folder Include="CasosDeUso\Dentista\Consultas\" />
+    <Folder Include="CasosDeUso\Paciente\Comandos\" />
+    <Folder Include="CasosDeUso\Paciente\Consultas\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.0.0" />
+  </ItemGroup>
+
+</Project>

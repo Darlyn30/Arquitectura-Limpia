@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "DientesLimpios.API.WebApi.Controllers.ConsultoriosController",
+    "Method": "Post",
+    "RelativePath": "api/consultorios",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "crearConsultorioDTO",
+        "Type": "DientesLimpios.API.WebApi.DTOs.Consultorios.CrearConsultorioDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DientesLimpios.API.WebApi.Controllers.ConsultoriosController",
+    "Method": "Get",
+    "RelativePath": "api/consultorios/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "DientesLimpios.Core.Aplicacion.CasosDeUso.Consultorio.Consultas.ObtenerDetalleConsultorio.DTO.ConsultorioDetalleDTO",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
