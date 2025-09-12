@@ -1,4 +1,5 @@
-﻿using DientesLimpios.Core.Dominio.Excepciones;
+﻿using DientesLimpios.Core.Dominio.Comunes;
+using DientesLimpios.Core.Dominio.Excepciones;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -7,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace DientesLimpios.Core.Dominio.Entidades
 {
-    public class Consultorio
+    public class Consultorio : EntidadAuditable
     {
         public Guid Id { get; private set; }
         public string? Nombre { get; private set; }

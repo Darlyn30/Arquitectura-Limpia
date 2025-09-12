@@ -1,10 +1,11 @@
-﻿using DientesLimpios.Core.Dominio.Enums;
+﻿using DientesLimpios.Core.Dominio.Comunes;
+using DientesLimpios.Core.Dominio.Enums;
 using DientesLimpios.Core.Dominio.Excepciones;
 using DientesLimpios.Core.Dominio.ObjetosDeValor;
 
 namespace DientesLimpios.Core.Dominio.Entidades
 {
-    public class Cita
+    public class Cita : EntidadAuditable
     {
         public Guid Id { get; private set; }
         public Guid PacienteId { get; private set; }

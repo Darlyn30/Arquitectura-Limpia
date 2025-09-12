@@ -102,3 +102,8 @@ En los casos de uso nos viene bien, ya que solo teniendo un mediador podemos ten
 ---
 
 ## 🔐 Capa de Identity
+
+- Aprendimos a manejar el tema de usuarios con entity
+- Proteger rutas de nuestro Backend
+- Autenticacion basada en claims
+- y Entidades auditables, para saber por ejemplo si se modifico una columna o se agrego un registro

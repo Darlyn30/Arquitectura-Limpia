@@ -1,4 +1,6 @@
-﻿using DientesLimpios.Infraestructura.Identidad.Modelos;
+﻿using DientesLimpios.Core.Aplicacion.Contratos.Identidad;
+using DientesLimpios.Infraestructura.Identidad.Modelos;
+using DientesLimpios.Infraestructura.Identidad.Servicios;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
@@ -16,7 +18,10 @@ namespace DientesLimpios.Infraestructura.Identidad
         {
             services.AddAuthentication(IdentityConstants.BearerScheme).AddBearerToken(IdentityConstants.BearerScheme);
 
-            services.AddAuthorizationBuilder();
+            services.AddAuthorization(opciones =>
+            {
+                opciones.AddPolicy("esadmin", politica => politica.RequireClaim("esadmin"));
+            });
 
             services.AddDbContext<DientesLimpiosIdentityDbContext>(options => 
             options.UseSqlServer("name=DientesLimpiosConnectionString"));
@@ -24,6 +29,9 @@ namespace DientesLimpios.Infraestructura.Identidad
             services.AddIdentityCore<Usuario>()
                 .AddEntityFrameworkStores<DientesLimpiosIdentityDbContext>()
                 .AddApiEndpoints();
+
+            services.AddTransient<IServicioUsuarios, ServicioUsuario>();
+            services.AddHttpContextAccessor();
         }
     }
 }

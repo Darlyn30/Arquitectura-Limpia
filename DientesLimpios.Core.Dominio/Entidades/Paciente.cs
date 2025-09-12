@@ -1,4 +1,5 @@
-﻿using DientesLimpios.Core.Dominio.Excepciones;
+﻿using DientesLimpios.Core.Dominio.Comunes;
+using DientesLimpios.Core.Dominio.Excepciones;
 using DientesLimpios.Core.Dominio.ObjetosDeValor;
 using System;
 using System.Collections.Generic;
@@ -8,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace DientesLimpios.Core.Dominio.Entidades
 {
-    public class Paciente
+    public class Paciente : EntidadAuditable
     {
         public Guid Id { get; private set; }
         public string? Nombre { get; private set; }

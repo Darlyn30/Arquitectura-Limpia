@@ -13,7 +13,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers(opciones =>
 {
-    opciones.Filters.Add(new AuthorizeFilter());
+    opciones.Filters.Add(new AuthorizeFilter("esadmin"));
 });
 
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
