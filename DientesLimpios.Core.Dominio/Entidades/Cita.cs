@@ -15,6 +15,10 @@ namespace DientesLimpios.Core.Dominio.Entidades
         public Consultorio? Consultorio { get; private set; }
         public EstadoCita Estado { get; private set; }
         public IntervaloDeTiempo IntervaloDeTiempo { get; private set; }
+
+        private Cita()
+        {
+        }
         public Cita(Guid pacienteId, Guid dentistaId, Guid consultorioId, IntervaloDeTiempo intervaloDeTiempo)
         {
 

@@ -12,14 +12,29 @@ namespace DientesLimpios.Core.Dominio.Entidades
         public Guid Id { get; private set; }
         public string? Nombre { get; private set; }
 
+        private Consultorio()
+        {
+        }
         public Consultorio(string nombre)
         {
-            if(string.IsNullOrWhiteSpace(nombre))
-                throw new ExcepcionDeReglaDeNegocio($"El {nameof(nombre)} es obligatorio.");
-
+            AplicarReglasDeNegocioNombre(nombre);
             Nombre = nombre;
             Id = Guid.NewGuid();
 
+        }
+
+        public void ActualizarNombre(string nombre)
+        {
+            AplicarReglasDeNegocioNombre(nombre);
+            Nombre = nombre;
+        }
+
+        private void AplicarReglasDeNegocioNombre(string nombre)
+        {
+            if (string.IsNullOrWhiteSpace(nombre))
+                throw new ExcepcionDeReglaDeNegocio($"El {nameof(nombre)} es obligatorio.");
+
+            Nombre = nombre;
         }
     }
 }

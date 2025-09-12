@@ -21,6 +21,9 @@ namespace DientesLimpios.Infraestructura.Persistencia
             // services.AddTransient<IMiRepositorio, MiRepositorio>();
             services.AddScoped<IRepositorioConsultorios, RepositorioConsultorios>();
             services.AddScoped<IUnidadDeTrabajo, UnidadDeTrabajoEFCore>();
+            services.AddScoped<IRepositorioPacientes, RepositorioPacientes>();
+            services.AddScoped<IRepositorioDentistas, RepositorioDentista>();
+            services.AddScoped<IRepositorioCitas, RepositorioCitas>();
 
             services.AddDbContext<DientesLimpiosDbContext>(options =>
                 options.UseSqlServer("name=DientesLimpiosConnectionString"));

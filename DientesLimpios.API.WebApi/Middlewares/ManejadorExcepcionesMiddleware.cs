@@ -1,4 +1,5 @@
 ﻿using DientesLimpios.Core.Aplicacion.Excepciones;
+using DientesLimpios.Core.Dominio.Excepciones;
 using System.Net;
 using System.Text.Json;
 
@@ -45,6 +46,11 @@ namespace DientesLimpios.API.WebApi.Middlewares
                     httpStatusCode = HttpStatusCode.BadRequest;
                     resultado = JsonSerializer.Serialize(excepcionDeValidacion.ErroresDeValidacion);
                     break;
+                case ExcepcionDeReglaDeNegocio excepcionDeReglaDeNegocio:
+                    httpStatusCode = HttpStatusCode.BadRequest;
+                    resultado = JsonSerializer.Serialize(excepcionDeReglaDeNegocio.Message);
+                    break;
+
             }
 
             context.Response.StatusCode = (int)httpStatusCode;

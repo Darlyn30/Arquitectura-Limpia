@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Pruebas.PruebasCapaDominio\\DientesLimpios.Pruebas.csproj": {}
+    "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Pruebas.PruebasCapaDominio\\DientesLimpios.Pruebas.csproj": {}
   },
   "projects": {
-    "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Core.Aplicacion\\DientesLimpios.Core.Aplicacion.csproj": {
+    "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Aplicacion\\DientesLimpios.Core.Aplicacion.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Core.Aplicacion\\DientesLimpios.Core.Aplicacion.csproj",
+        "projectUniqueName": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Aplicacion\\DientesLimpios.Core.Aplicacion.csproj",
         "projectName": "DientesLimpios.Core.Aplicacion",
-        "projectPath": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Core.Aplicacion\\DientesLimpios.Core.Aplicacion.csproj",
-        "packagesPath": "C:\\Users\\darly\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Core.Aplicacion\\obj\\",
+        "projectPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Aplicacion\\DientesLimpios.Core.Aplicacion.csproj",
+        "packagesPath": "C:\\Users\\Darlyn Dev\\.nuget\\packages\\",
+        "outputPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Aplicacion\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\darly\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Darlyn Dev\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -32,8 +32,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj": {
-                "projectPath": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj"
+              "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj": {
+                "projectPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj"
               }
             }
           }
@@ -57,6 +57,10 @@
             "FluentValidation.DependencyInjectionExtensions": {
               "target": "Package",
               "version": "[12.0.0, )"
+            },
+            "Scrutor": {
+              "target": "Package",
+              "version": "[6.1.0, )"
             }
           },
           "imports": [
@@ -75,24 +79,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj": {
+    "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj",
+        "projectUniqueName": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj",
         "projectName": "DientesLimpios.Core.Dominio",
-        "projectPath": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj",
-        "packagesPath": "C:\\Users\\darly\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Core.Dominio\\obj\\",
+        "projectPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj",
+        "packagesPath": "C:\\Users\\Darlyn Dev\\.nuget\\packages\\",
+        "outputPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Dominio\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\darly\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Darlyn Dev\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -140,24 +144,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Pruebas.PruebasCapaDominio\\DientesLimpios.Pruebas.csproj": {
+    "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Pruebas.PruebasCapaDominio\\DientesLimpios.Pruebas.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Pruebas.PruebasCapaDominio\\DientesLimpios.Pruebas.csproj",
+        "projectUniqueName": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Pruebas.PruebasCapaDominio\\DientesLimpios.Pruebas.csproj",
         "projectName": "DientesLimpios.Pruebas",
-        "projectPath": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Pruebas.PruebasCapaDominio\\DientesLimpios.Pruebas.csproj",
-        "packagesPath": "C:\\Users\\darly\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Pruebas.PruebasCapaDominio\\obj\\",
+        "projectPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Pruebas.PruebasCapaDominio\\DientesLimpios.Pruebas.csproj",
+        "packagesPath": "C:\\Users\\Darlyn Dev\\.nuget\\packages\\",
+        "outputPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Pruebas.PruebasCapaDominio\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\darly\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Darlyn Dev\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -172,11 +176,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Core.Aplicacion\\DientesLimpios.Core.Aplicacion.csproj": {
-                "projectPath": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Core.Aplicacion\\DientesLimpios.Core.Aplicacion.csproj"
+              "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Aplicacion\\DientesLimpios.Core.Aplicacion.csproj": {
+                "projectPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Aplicacion\\DientesLimpios.Core.Aplicacion.csproj"
               },
-              "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj": {
-                "projectPath": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj"
+              "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj": {
+                "projectPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj"
               }
             }
           }
@@ -226,7 +230,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

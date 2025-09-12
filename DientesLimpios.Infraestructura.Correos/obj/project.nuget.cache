@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "aht5NIPDGqI=",
+  "success": true,
+  "projectFilePath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Infraestructura.Correos\\DientesLimpios.Infraestructura.Correos.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Darlyn Dev\\.nuget\\packages\\fluentvalidation\\12.0.0\\fluentvalidation.12.0.0.nupkg.sha512",
+    "C:\\Users\\Darlyn Dev\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.0.0\\fluentvalidation.dependencyinjectionextensions.12.0.0.nupkg.sha512",
+    "C:\\Users\\Darlyn Dev\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.9\\microsoft.extensions.configuration.abstractions.9.0.9.nupkg.sha512",
+    "C:\\Users\\Darlyn Dev\\.nuget\\packages\\microsoft.extensions.configuration.binder\\9.0.9\\microsoft.extensions.configuration.binder.9.0.9.nupkg.sha512",
+    "C:\\Users\\Darlyn Dev\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.1\\microsoft.extensions.dependencyinjection.abstractions.8.0.1.nupkg.sha512",
+    "C:\\Users\\Darlyn Dev\\.nuget\\packages\\microsoft.extensions.dependencymodel\\8.0.2\\microsoft.extensions.dependencymodel.8.0.2.nupkg.sha512",
+    "C:\\Users\\Darlyn Dev\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.9\\microsoft.extensions.primitives.9.0.9.nupkg.sha512",
+    "C:\\Users\\Darlyn Dev\\.nuget\\packages\\scrutor\\6.1.0\\scrutor.6.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

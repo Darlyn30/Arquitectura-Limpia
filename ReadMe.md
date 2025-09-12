@@ -7,11 +7,9 @@ Este documento contiene mis notas sobre **Arquitectura Limpia** y cómo aplicarl
 ## 📌 Introducción
 
 - Aqui vimos que es la arquitectura y sus ventajas y desveentajas
-- Los Diferentes tipos de arquitectura como la monolotica
+- Los Diferentes tipos de arquitectura como la: 1.monolotica 2. En capas y 3. Arquitectura limpia
 ![arquitectura_monolitica](./imgs/arquitectura_monolitica_three.png)
-en capas
 ![arquitectura_en_capas](./imgs/arquitectura_en_capas_three.png)
-arquitectura limpia
 ![arquitectura_limpia_three](./imgs/arquitectura_limpia_three.png)
 ---
 
@@ -83,4 +81,24 @@ En los casos de uso nos viene bien, ya que solo teniendo un mediador podemos ten
 ## 🚀 Desarrollando Casos de Uso
 
 - Vamos a terminar los casos de uso que estabamos construyendo en nuestra capa de **Aplicacion**
+- Terminamos todos los casos de uso pendientes de la aplicacion
+- Al final aprendimos a como enviar correos con la capa de shared que aqui le puse correo jeje
+- Creamos 2 servicios de correo, uno para confirmar la cita y otro para recordatorio
+- Debemos crear un job que sea el que se encargue del servicio de recordatorio
+- Este lo que hace es que se ejecute diario ese servicio de recordatorio
+![job](./imgs/job.png)
+-para utilizar el job solo lo incluimos en nuestro Program o Startup
+![incluir_job](./imgs/incluir_job.png)
+- Incluimos la paginacion tambien para no pasarle digase 1000 registros de un golpe al usuario, no seria agradable
+- Primero hacemos un queryable
+![queryable](./imgs/queryable_paginacion.png)
+- Le creamos un DTO
+![dto_q](./imgs/paginadoDTO.png)
+- Aqui le pasamos la pagina que queremos y cuantos registros queremos por paginado
+![insertar_paginado_en_cabecera](./imgs/insertar_paginado_en_cabecera.png)
+- Y por ultimo, como utilizar el paginado
+![utilizar_paginado](./imgs/utilizar_paginado.png)
 
+---
+
+## 🔐 Capa de Identity

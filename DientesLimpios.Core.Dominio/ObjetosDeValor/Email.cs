@@ -11,6 +11,9 @@ namespace DientesLimpios.Core.Dominio.ObjetosDeValor
     {
         public string? Valor { get; }
 
+        private Email()
+        {
+        }
         public Email(string email)
         {
             if (string.IsNullOrWhiteSpace(email))

@@ -11,6 +11,10 @@ namespace DientesLimpios.Core.Dominio.ObjetosDeValor
     {
         public DateTime Inicio { get; }
         public DateTime Fin { get; }
+
+        private IntervaloDeTiempo()
+        {
+        }
         public IntervaloDeTiempo(DateTime fechaInicio, DateTime fechaFin)
         {
             if (fechaInicio > fechaFin)

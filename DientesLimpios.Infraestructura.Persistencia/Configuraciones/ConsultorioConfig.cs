@@ -14,7 +14,6 @@ namespace DientesLimpios.Infraestructura.Persistencia.Configuraciones
         public void Configure(EntityTypeBuilder<Consultorio> builder)
         {
             builder.Property(prop => prop.Nombre)
-                .HasColumnName("Nombre")
                 .IsRequired()
                 .HasMaxLength(150);
         }

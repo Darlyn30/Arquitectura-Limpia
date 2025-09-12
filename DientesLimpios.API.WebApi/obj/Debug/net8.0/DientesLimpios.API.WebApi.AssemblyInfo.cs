@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("d6315258-8a54-4094-9a9d-dd3997a99dd8")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("DientesLimpios.API.WebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6a9e3084d648a24e551855d3f2deb44503ae28cc")]
 [assembly: System.Reflection.AssemblyProductAttribute("DientesLimpios.API.WebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DientesLimpios.API.WebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

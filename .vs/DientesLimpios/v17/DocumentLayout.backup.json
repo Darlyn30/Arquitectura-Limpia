@@ -1,22 +1,29 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\darly\\Music\\DientesLimpios\\",
+  "WorkspaceRootPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DC7EB579-42A9-4FD7-B767-E40287A4B9C7}|DientesLimpios.API.WebApi\\DientesLimpios.API.WebApi.csproj|c:\\users\\darly\\music\\dienteslimpios\\dienteslimpios.api.webapi\\middlewares\\manejadorexcepcionesmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC7EB579-42A9-4FD7-B767-E40287A4B9C7}|DientesLimpios.API.WebApi\\DientesLimpios.API.WebApi.csproj|solutionrelative:dienteslimpios.api.webapi\\middlewares\\manejadorexcepcionesmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{69D0DDC9-5E33-4F8E-A449-0199C21C8E91}|DientesLimpios.Infraestructura.Identidad\\DientesLimpios.Infraestructura.Identidad.csproj|e:\\proyectos_c#\\dienteslimpios\\arquitectura-limpia\\dienteslimpios.infraestructura.identidad\\dienteslimpiosidentitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D0DDC9-5E33-4F8E-A449-0199C21C8E91}|DientesLimpios.Infraestructura.Identidad\\DientesLimpios.Infraestructura.Identidad.csproj|solutionrelative:dienteslimpios.infraestructura.identidad\\dienteslimpiosidentitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC7EB579-42A9-4FD7-B767-E40287A4B9C7}|DientesLimpios.API.WebApi\\DientesLimpios.API.WebApi.csproj|c:\\users\\darly\\music\\dienteslimpios\\dienteslimpios.api.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DC7EB579-42A9-4FD7-B767-E40287A4B9C7}|DientesLimpios.API.WebApi\\DientesLimpios.API.WebApi.csproj|e:\\proyectos_c#\\dienteslimpios\\arquitectura-limpia\\dienteslimpios.api.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DC7EB579-42A9-4FD7-B767-E40287A4B9C7}|DientesLimpios.API.WebApi\\DientesLimpios.API.WebApi.csproj|solutionrelative:dienteslimpios.api.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC7EB579-42A9-4FD7-B767-E40287A4B9C7}|DientesLimpios.API.WebApi\\DientesLimpios.API.WebApi.csproj|c:\\users\\darly\\music\\dienteslimpios\\dienteslimpios.api.webapi\\controllers\\consultorioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC7EB579-42A9-4FD7-B767-E40287A4B9C7}|DientesLimpios.API.WebApi\\DientesLimpios.API.WebApi.csproj|solutionrelative:dienteslimpios.api.webapi\\controllers\\consultorioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{69D0DDC9-5E33-4F8E-A449-0199C21C8E91}|DientesLimpios.Infraestructura.Identidad\\DientesLimpios.Infraestructura.Identidad.csproj|e:\\proyectos_c#\\dienteslimpios\\arquitectura-limpia\\dienteslimpios.infraestructura.identidad\\registrodeserviciosdeidentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D0DDC9-5E33-4F8E-A449-0199C21C8E91}|DientesLimpios.Infraestructura.Identidad\\DientesLimpios.Infraestructura.Identidad.csproj|solutionrelative:dienteslimpios.infraestructura.identidad\\registrodeserviciosdeidentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC7EB579-42A9-4FD7-B767-E40287A4B9C7}|DientesLimpios.API.WebApi\\DientesLimpios.API.WebApi.csproj|c:\\users\\darly\\music\\dienteslimpios\\dienteslimpios.api.webapi\\dtos\\consultorios\\crearconsultoriodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC7EB579-42A9-4FD7-B767-E40287A4B9C7}|DientesLimpios.API.WebApi\\DientesLimpios.API.WebApi.csproj|solutionrelative:dienteslimpios.api.webapi\\dtos\\consultorios\\crearconsultoriodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{69D0DDC9-5E33-4F8E-A449-0199C21C8E91}|DientesLimpios.Infraestructura.Identidad\\DientesLimpios.Infraestructura.Identidad.csproj|e:\\proyectos_c#\\dienteslimpios\\arquitectura-limpia\\dienteslimpios.infraestructura.identidad\\modelos\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D0DDC9-5E33-4F8E-A449-0199C21C8E91}|DientesLimpios.Infraestructura.Identidad\\DientesLimpios.Infraestructura.Identidad.csproj|solutionrelative:dienteslimpios.infraestructura.identidad\\modelos\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7EB579-42A9-4FD7-B767-E40287A4B9C7}|DientesLimpios.API.WebApi\\DientesLimpios.API.WebApi.csproj|e:\\proyectos_c#\\dienteslimpios\\arquitectura-limpia\\dienteslimpios.api.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DC7EB579-42A9-4FD7-B767-E40287A4B9C7}|DientesLimpios.API.WebApi\\DientesLimpios.API.WebApi.csproj|solutionrelative:dienteslimpios.api.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Darlyn Dev\\AppData\\Roaming\\Microsoft\\UserSecrets\\d6315258-8a54-4094-9a9d-dd3997a99dd8\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -29,55 +36,83 @@
           "SelectedChildIndex": 1,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.API.WebApi\\Program.cs",
-              "RelativeDocumentMoniker": "DientesLimpios.API.WebApi\\Program.cs",
-              "ToolTip": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.API.WebApi\\Program.cs",
-              "RelativeToolTip": "DientesLimpios.API.WebApi\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T07:09:28.656Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ManejadorExcepcionesMiddleware.cs",
-              "DocumentMoniker": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.API.WebApi\\Middlewares\\ManejadorExcepcionesMiddleware.cs",
-              "RelativeDocumentMoniker": "DientesLimpios.API.WebApi\\Middlewares\\ManejadorExcepcionesMiddleware.cs",
-              "ToolTip": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.API.WebApi\\Middlewares\\ManejadorExcepcionesMiddleware.cs",
-              "RelativeToolTip": "DientesLimpios.API.WebApi\\Middlewares\\ManejadorExcepcionesMiddleware.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAAAD0AAAAJAAAAAAAAAA==",
+              "Title": "DientesLimpiosIdentityDbContext.cs",
+              "DocumentMoniker": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Infraestructura.Identidad\\DientesLimpiosIdentityDbContext.cs",
+              "RelativeDocumentMoniker": "DientesLimpios.Infraestructura.Identidad\\DientesLimpiosIdentityDbContext.cs",
+              "ToolTip": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Infraestructura.Identidad\\DientesLimpiosIdentityDbContext.cs",
+              "RelativeToolTip": "DientesLimpios.Infraestructura.Identidad\\DientesLimpiosIdentityDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T06:52:29.993Z",
+              "WhenOpened": "2025-09-11T23:20:03.897Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ConsultoriosController.cs",
-              "DocumentMoniker": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.API.WebApi\\Controllers\\ConsultoriosController.cs",
-              "RelativeDocumentMoniker": "DientesLimpios.API.WebApi\\Controllers\\ConsultoriosController.cs",
-              "ToolTip": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.API.WebApi\\Controllers\\ConsultoriosController.cs",
-              "RelativeToolTip": "DientesLimpios.API.WebApi\\Controllers\\ConsultoriosController.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAuwBsAAAAdAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.API.WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "DientesLimpios.API.WebApi\\Program.cs",
+              "ToolTip": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.API.WebApi\\Program.cs",
+              "RelativeToolTip": "DientesLimpios.API.WebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T06:42:16.98Z",
+              "WhenOpened": "2025-09-11T23:12:28.357Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "CrearConsultorioDTO.cs",
-              "DocumentMoniker": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.API.WebApi\\DTOs\\Consultorios\\CrearConsultorioDTO.cs",
-              "RelativeDocumentMoniker": "DientesLimpios.API.WebApi\\DTOs\\Consultorios\\CrearConsultorioDTO.cs",
-              "ToolTip": "C:\\Users\\darly\\Music\\DientesLimpios\\DientesLimpios.API.WebApi\\DTOs\\Consultorios\\CrearConsultorioDTO.cs",
-              "RelativeToolTip": "DientesLimpios.API.WebApi\\DTOs\\Consultorios\\CrearConsultorioDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Infraestructura.Identidad\\Modelos\\Usuario.cs",
+              "RelativeDocumentMoniker": "DientesLimpios.Infraestructura.Identidad\\Modelos\\Usuario.cs",
+              "ToolTip": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Infraestructura.Identidad\\Modelos\\Usuario.cs",
+              "RelativeToolTip": "DientesLimpios.Infraestructura.Identidad\\Modelos\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T06:41:18.622Z",
+              "WhenOpened": "2025-09-11T23:00:03.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegistroDeServiciosDeIdentidad.cs",
+              "DocumentMoniker": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Infraestructura.Identidad\\RegistroDeServiciosDeIdentidad.cs",
+              "RelativeDocumentMoniker": "DientesLimpios.Infraestructura.Identidad\\RegistroDeServiciosDeIdentidad.cs",
+              "ToolTip": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Infraestructura.Identidad\\RegistroDeServiciosDeIdentidad.cs",
+              "RelativeToolTip": "DientesLimpios.Infraestructura.Identidad\\RegistroDeServiciosDeIdentidad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T22:20:15.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\Darlyn Dev\\AppData\\Roaming\\Microsoft\\UserSecrets\\d6315258-8a54-4094-9a9d-dd3997a99dd8\\secrets.json",
+              "ToolTip": "C:\\Users\\Darlyn Dev\\AppData\\Roaming\\Microsoft\\UserSecrets\\d6315258-8a54-4094-9a9d-dd3997a99dd8\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-10T21:56:25.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.API.WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "DientesLimpios.API.WebApi\\appsettings.json",
+              "ToolTip": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.API.WebApi\\appsettings.json",
+              "RelativeToolTip": "DientesLimpios.API.WebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-10T21:55:24.374Z",
               "EditorCaption": ""
             }
           ]

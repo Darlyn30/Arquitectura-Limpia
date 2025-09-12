@@ -14,17 +14,41 @@ namespace DientesLimpios.Core.Dominio.Entidades
         public string? Nombre { get; private set; }
         public Email Email { get; private set; }
 
+        private Dentista()
+        {
+        }
         public Dentista(string nombreDentista, Email emailDentista)
         {
-            if(string.IsNullOrWhiteSpace(nombreDentista))
-                throw new ExcepcionDeReglaDeNegocio($"El {nameof(nombreDentista)} es obligatorio.");
-
-            if(emailDentista is null)
-                throw new ExcepcionDeReglaDeNegocio($"El {nameof(emailDentista)} es obligatorio.");
+            AplicarReglasDeNegocioNombre(nombreDentista);
+            AplicarReglasDeNegocioEmail(emailDentista);
 
             Id = Guid.NewGuid();
             Nombre = nombreDentista;
             Email = emailDentista;
+        }
+
+        public void ActualizarNombre(string nombreDentista)
+        {
+            AplicarReglasDeNegocioNombre(nombreDentista);
+            Nombre = nombreDentista;
+        }
+
+        private void AplicarReglasDeNegocioNombre(string nombrePaciente)
+        {
+            if (string.IsNullOrWhiteSpace(nombrePaciente))
+                throw new ExcepcionDeReglaDeNegocio($"El {nameof(nombrePaciente)} es obligatorio.");
+        }
+
+        public void ActualizarEmail(Email emailDentista)
+        {
+            AplicarReglasDeNegocioEmail(emailDentista);
+            Email = emailDentista;
+        }
+        private void AplicarReglasDeNegocioEmail(Email emailDentista)
+        {
+            if (emailDentista is null)
+                throw new ExcepcionDeReglaDeNegocio($"El {nameof(emailDentista)} es obligatorio.");
+
         }
     }
 }

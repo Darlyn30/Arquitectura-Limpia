@@ -1,0 +1,227 @@
+{
+  "format": 1,
+  "restore": {
+    "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Infraestructura.Correos\\DientesLimpios.Infraestructura.Correos.csproj": {}
+  },
+  "projects": {
+    "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Aplicacion\\DientesLimpios.Core.Aplicacion.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Aplicacion\\DientesLimpios.Core.Aplicacion.csproj",
+        "projectName": "DientesLimpios.Core.Aplicacion",
+        "projectPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Aplicacion\\DientesLimpios.Core.Aplicacion.csproj",
+        "packagesPath": "C:\\Users\\Darlyn Dev\\.nuget\\packages\\",
+        "outputPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Aplicacion\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Darlyn Dev\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj": {
+                "projectPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentValidation.DependencyInjectionExtensions": {
+              "target": "Package",
+              "version": "[12.0.0, )"
+            },
+            "Scrutor": {
+              "target": "Package",
+              "version": "[6.1.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj",
+        "projectName": "DientesLimpios.Core.Dominio",
+        "projectPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Dominio\\DientesLimpios.Core.Dominio.csproj",
+        "packagesPath": "C:\\Users\\Darlyn Dev\\.nuget\\packages\\",
+        "outputPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Dominio\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Darlyn Dev\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Infraestructura.Correos\\DientesLimpios.Infraestructura.Correos.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Infraestructura.Correos\\DientesLimpios.Infraestructura.Correos.csproj",
+        "projectName": "DientesLimpios.Infraestructura.Correos",
+        "projectPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Infraestructura.Correos\\DientesLimpios.Infraestructura.Correos.csproj",
+        "packagesPath": "C:\\Users\\Darlyn Dev\\.nuget\\packages\\",
+        "outputPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Infraestructura.Correos\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Darlyn Dev\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Aplicacion\\DientesLimpios.Core.Aplicacion.csproj": {
+                "projectPath": "E:\\proyectos_c#\\DientesLimpios\\Arquitectura-Limpia\\DientesLimpios.Core.Aplicacion\\DientesLimpios.Core.Aplicacion.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Configuration.Binder": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

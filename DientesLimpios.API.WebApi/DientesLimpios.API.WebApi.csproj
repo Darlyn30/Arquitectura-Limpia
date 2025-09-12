@@ -4,6 +4,7 @@
     <TargetFramework>net8.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>d6315258-8a54-4094-9a9d-dd3997a99dd8</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>
@@ -16,6 +17,8 @@
 
   <ItemGroup>
     <ProjectReference Include="..\DientesLimpios.Core.Aplicacion\DientesLimpios.Core.Aplicacion.csproj" />
+    <ProjectReference Include="..\DientesLimpios.Infraestructura.Correos\DientesLimpios.Infraestructura.Correos.csproj" />
+    <ProjectReference Include="..\DientesLimpios.Infraestructura.Identidad\DientesLimpios.Infraestructura.Identidad.csproj" />
     <ProjectReference Include="..\DientesLimpios.Infraestructura.Persistencia\DientesLimpios.Infraestructura.Persistencia.csproj" />
   </ItemGroup>
 

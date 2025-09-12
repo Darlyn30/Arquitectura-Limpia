@@ -35,6 +35,11 @@ namespace DientesLimpios.Infraestructura.Persistencia.Repositorios
             return Task.FromResult(true);
         }
 
+        public async Task<int> ObtenerCantidadTotalRegistros()
+        {
+            return await context.Set<T>().CountAsync();
+        }
+
         public async Task<T> ObtenerPorId(Guid id)
         {
             return await context.Set<T>().FindAsync(id);

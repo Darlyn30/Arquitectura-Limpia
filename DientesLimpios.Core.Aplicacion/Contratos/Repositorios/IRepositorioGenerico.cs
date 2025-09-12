@@ -8,6 +8,7 @@ namespace DientesLimpios.Core.Aplicacion.Contratos.Repositorios
 {
     public interface IRepositorioGenerico<T> where T : class
     {
+        Task<int> ObtenerCantidadTotalRegistros();
         Task<T> Crear(T entidad);
         Task<T> Editar(T entidad);
         Task<bool> Eliminar(T entidad);
